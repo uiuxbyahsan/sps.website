@@ -1,36 +1,39 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Shah Petroleum Service — Landing Site
 
-## Getting Started
+One-page landing site for Shah Petroleum Service, a petrol/diesel wholesale supplier in Sindh, Pakistan.
 
-First, run the development server:
+**Stack:** Next.js 14 · Tailwind CSS · Framer Motion
+
+## Run locally
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open http://localhost:3000.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Updating the fuel price (every 2 weeks)
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Edit [`data/fuelPrice.json`](data/fuelPrice.json):
 
-## Learn More
+```json
+{
+  "petrol": "310.71",
+  "diesel": "323.30",
+  "effectiveDate": "July 11, 2026"
+}
+```
 
-To learn more about Next.js, take a look at the following resources:
+Change the numbers and date, save, and redeploy. No code changes needed.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Contact form
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The form has no backend — submitting opens WhatsApp (+92 340 2727725) with the
+enquiry pre-filled, matching the business's primary conversion path. Swap in an
+email/API handler later if needed.
 
-## Deploy on Vercel
+## Images
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+All images live in `public/images/`. Source files are in the parent folder;
+the large AI-generated PNGs were converted to compressed JPEGs for the web.
